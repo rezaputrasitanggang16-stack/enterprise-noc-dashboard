@@ -1,0 +1,77 @@
+{
+  "devices": [
+    {
+      "id": "FW-01",
+      "name": "FortiGate-120G-MainFW",
+      "category": "Network Security",
+      "ip": "192.168.10.1",
+      "port": 443,
+      "location": "Main Server Rack",
+      "critical": true
+    },
+    {
+      "id": "RTR-01",
+      "name": "MikroTik-ISP1-Indosat",
+      "category": "WAN Router",
+      "ip": "192.168.10.2",
+      "port": 8291,
+      "location": "Main Server Rack",
+      "critical": true
+    },
+    {
+      "id": "RTR-02",
+      "name": "MikroTik-ISP2-Remala",
+      "category": "WAN Router",
+      "ip": "192.168.10.3",
+      "port": 8291,
+      "location": "Main Server Rack",
+      "critical": true
+    },
+    {
+      "id": "SW-01",
+      "name": "Cisco-Meraki-MS120-Core",
+      "category": "Switching & WiFi",
+      "ip": "192.168.10.10",
+      "port": 22,
+      "location": "IDF Floor 1",
+      "critical": true
+    },
+    {
+      "id": "PWR-01",
+      "name": "Eaton-9PX-UPS-Server",
+      "category": "Power & Cooling",
+      "ip": "192.168.20.5",
+      "port": 161,
+      "location": "Server Room",
+      "critical": true,
+      "battery_threshold": 30
+    },
+    {
+      "id": "SEC-01",
+      "name": "Hikvision-NVR-8CH",
+      "category": "Physical Security",
+      "ip": "192.168.30.10",
+      "port": 8000,
+      "location": "Security Control Room",
+      "critical": false
+    },
+    {
+      "id": "SEC-02",
+      "name": "AccessDoor-ServerRoom",
+      "category": "Physical Security",
+      "ip": "192.168.30.20",
+      "port": 4370,
+      "location": "Server Room Door",
+      "critical": true
+    },
+    {
+      "id": "AV-01",
+      "name": "Huawei-IdeaHub-S2-Boardroom",
+      "category": "AV & Collaboration",
+      "ip": "192.168.40.15",
+      "port": 443,
+      "location": "Main Boardroom",
+      "critical": false
+    }
+  ]
+}
